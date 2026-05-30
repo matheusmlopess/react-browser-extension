@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "Zaigo 4-Year Projection",
+  "version": "1.0.0",
+  "description": "Salary negotiation projection tool for Zaigo.ai contract",
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "permissions": []
+}
