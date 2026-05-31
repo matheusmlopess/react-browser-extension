@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "Zaigo 4-Year Projection",
+  "name": "React Browser Extension",
   "version": "1.0.0",
-  "description": "Salary negotiation projection tool for Zaigo.ai contract",
+  "description": "Chrome and Edge extension starter built with React JSX and Vite",
   "chrome_url_overrides": {
     "newtab": "index.html"
   },
